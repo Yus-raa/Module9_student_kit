@@ -1,0 +1,18 @@
+{
+  "when": "2026-12-19 11:45:28",
+  "model_version": "mock-2025-01",
+  "prompt_version": "v1",
+  "data": {
+    "golden_set": "6c0d3a3c42d5",
+    "docs": "f5b87b3bfbfa"
+  },
+  "python": "3.12.6",
+  "metrics": {
+    "correctness": 1.0,
+    "groundedness": 1.0,
+    "refusal_accuracy": 1.0,
+    "retrieval_hit_at_k": 1.0,
+    "schema_valid": 1.0,
+    "latency_p95_ms": 18.38
+  }
+}
